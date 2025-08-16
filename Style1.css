@@ -1,0 +1,85 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+}
+
+/* Navbar Styling */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: rgba(250, 9, 238, 0.897);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  transition: background-color 0.3s, box-shadow 0.3s;
+  z-index: 1000;
+}
+
+.navbar.scrolled {
+  background-color: rgba(12, 158, 226, 0.89);
+  box-shadow: 0 2px 10px rgba(12, 160, 219, 0.3);
+}
+
+.navbar:hover {
+    background-color: #ec2b09;
+    transform: scale(1.04);
+}
+
+.navbar .logo {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ffee00;
+  transform: scale(1.1);
+}
+
+/* Section Styling */
+section {
+  height: 100vh;
+  padding: 100px 2rem 2rem 2rem;
+  
+}
+
+#home {
+  background-color: #0fe750;
+  h1 {color: red;}
+}
+
+#features {
+  background-color: #23a5b671;
+  h2 { color: orchid;}
+}
+
+#about {
+    background-color: #947886;
+    h2 { color: teal;}
+  } 
+
+#contact {
+    background-color: #fcf9f9;
+  }
